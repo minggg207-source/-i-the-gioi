@@ -1,0 +1,899 @@
+{
+  "version": "1.0.0",
+  "profiles": [
+    {
+      "heroId": "butterfly",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.0,
+        "weaponScale": 1.05,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1400, "loop": true, "intensity": 1.0 },
+        "MOVE": { "durationMs": 220, "loop": true, "intensity": 1.1 },
+        "BASIC_ATTACK": { "durationMs": 320, "loop": false, "intensity": 1.05 },
+        "SKILL": { "durationMs": 520, "loop": false, "intensity": 1.25 },
+        "PASSIVE_EFFECT": { "durationMs": 420, "loop": false, "intensity": 1.0 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "agile",
+        "skinTone": "#fde2d4",
+        "hairStyle": "ponytail",
+        "hairColor": "#1e293b",
+        "hairHighlight": "#38bdf8",
+        "eyeColor": "#38bdf8",
+        "eyeStyle": "sharp",
+        "outfitStyle": "assassin_uniform",
+        "primaryColor": "#0f172a",
+        "secondaryColor": "#1d4ed8",
+        "trimColor": "#f472b6",
+        "headgear": "hair_ribbon",
+        "backAccessory": "scarf",
+        "weaponKind": "single_sword",
+        "weaponPrimary": "#e2e8f0",
+        "weaponAccent": "#f472b6",
+        "motif": "sakura_blade",
+        "pilotVerified": true
+      }
+    },
+    {
+      "heroId": "violet",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.0,
+        "weaponScale": 1.05,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1450, "loop": true, "intensity": 1.0 },
+        "MOVE": { "durationMs": 220, "loop": true, "intensity": 1.15 },
+        "BASIC_ATTACK": { "durationMs": 300, "loop": false, "intensity": 1.0 },
+        "SKILL": { "durationMs": 500, "loop": false, "intensity": 1.2 },
+        "PASSIVE_EFFECT": { "durationMs": 400, "loop": false, "intensity": 1.0 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "agile",
+        "skinTone": "#fce3d5",
+        "hairStyle": "twin_tails",
+        "hairColor": "#4c1d95",
+        "hairHighlight": "#c084fc",
+        "eyeColor": "#a855f7",
+        "eyeStyle": "sharp",
+        "outfitStyle": "gunslinger_coat",
+        "primaryColor": "#1e1b4b",
+        "secondaryColor": "#7e22ce",
+        "trimColor": "#fb7185",
+        "headgear": "rose_clip",
+        "backAccessory": "scarf",
+        "weaponKind": "revolver",
+        "weaponPrimary": "#334155",
+        "weaponAccent": "#c084fc",
+        "motif": "black_rose"
+      }
+    },
+    {
+      "heroId": "caroline",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.0,
+        "weaponScale": 1.1,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1400, "loop": true, "intensity": 1.0 },
+        "MOVE": { "durationMs": 230, "loop": true, "intensity": 1.1 },
+        "BASIC_ATTACK": { "durationMs": 320, "loop": false, "intensity": 1.1 },
+        "SKILL": { "durationMs": 540, "loop": false, "intensity": 1.25 },
+        "PASSIVE_EFFECT": { "durationMs": 380, "loop": false, "intensity": 1.0 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "noble",
+        "skinTone": "#fde6d8",
+        "hairStyle": "bob_stylish",
+        "hairColor": "#fbbf24",
+        "hairHighlight": "#fef3c7",
+        "eyeColor": "#f43f5e",
+        "eyeStyle": "bright",
+        "outfitStyle": "noble_jacket",
+        "primaryColor": "#881337",
+        "secondaryColor": "#f43f5e",
+        "trimColor": "#e0f2fe",
+        "headgear": "fashion_beret",
+        "backAccessory": "none",
+        "weaponKind": "shotgun",
+        "weaponPrimary": "#1e293b",
+        "weaponAccent": "#7dd3fc",
+        "motif": "diamond_spark"
+      }
+    },
+    {
+      "heroId": "skai",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.0,
+        "weaponScale": 1.0,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1350, "loop": true, "intensity": 1.05 },
+        "MOVE": { "durationMs": 210, "loop": true, "intensity": 1.15 },
+        "BASIC_ATTACK": { "durationMs": 280, "loop": false, "intensity": 1.0 },
+        "SKILL": { "durationMs": 500, "loop": false, "intensity": 1.2 },
+        "PASSIVE_EFFECT": { "durationMs": 380, "loop": false, "intensity": 1.0 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "male",
+        "bodySilhouette": "agile",
+        "skinTone": "#fad8c3",
+        "hairStyle": "spiky_short",
+        "hairColor": "#0369a1",
+        "hairHighlight": "#38bdf8",
+        "eyeColor": "#0ea5e9",
+        "eyeStyle": "bright",
+        "outfitStyle": "street_blazer",
+        "primaryColor": "#0c4a6e",
+        "secondaryColor": "#0284c7",
+        "trimColor": "#e2e8f0",
+        "headgear": "none",
+        "backAccessory": "scarf",
+        "weaponKind": "dual_pistols",
+        "weaponPrimary": "#cbd5e1",
+        "weaponAccent": "#38bdf8",
+        "motif": "silver_cable"
+      }
+    },
+    {
+      "heroId": "windy",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 0.98,
+        "weaponScale": 1.05,
+        "heightOffset": -7
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1600, "loop": true, "intensity": 1.1 },
+        "MOVE": { "durationMs": 230, "loop": true, "intensity": 1.1 },
+        "BASIC_ATTACK": { "durationMs": 300, "loop": false, "intensity": 1.0 },
+        "SKILL": { "durationMs": 480, "loop": false, "intensity": 1.15 },
+        "PASSIVE_EFFECT": { "durationMs": 450, "loop": false, "intensity": 1.15 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "slender",
+        "skinTone": "#fde5d7",
+        "hairStyle": "flowing_long",
+        "hairColor": "#0d9488",
+        "hairHighlight": "#99f6e4",
+        "eyeColor": "#2dd4bf",
+        "eyeStyle": "gentle",
+        "outfitStyle": "spirit_mantle",
+        "primaryColor": "#115e59",
+        "secondaryColor": "#2dd4bf",
+        "trimColor": "#e2e8f0",
+        "headgear": "wind_wreath",
+        "backAccessory": "wind_ribbons",
+        "weaponKind": "wind_chimes",
+        "weaponPrimary": "#cbd5e1",
+        "weaponAccent": "#5eead4",
+        "motif": "wind_leaf"
+      }
+    },
+    {
+      "heroId": "upmax",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.02,
+        "bodyScale": 0.96,
+        "weaponScale": 1.1,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1350, "loop": true, "intensity": 1.05 },
+        "MOVE": { "durationMs": 210, "loop": true, "intensity": 1.1 },
+        "BASIC_ATTACK": { "durationMs": 300, "loop": false, "intensity": 1.0 },
+        "SKILL": { "durationMs": 520, "loop": false, "intensity": 1.2 },
+        "PASSIVE_EFFECT": { "durationMs": 440, "loop": false, "intensity": 1.2 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "male",
+        "bodySilhouette": "agile",
+        "skinTone": "#fbe0cc",
+        "hairStyle": "messy_genius",
+        "hairColor": "#92400e",
+        "hairHighlight": "#fbbf24",
+        "eyeColor": "#f59e0b",
+        "eyeStyle": "bright",
+        "outfitStyle": "tech_vest",
+        "primaryColor": "#1e293b",
+        "secondaryColor": "#d97706",
+        "trimColor": "#fde047",
+        "headgear": "goggles",
+        "backAccessory": "mini_drone",
+        "weaponKind": "wrench_drone",
+        "weaponPrimary": "#f59e0b",
+        "weaponAccent": "#38bdf8",
+        "motif": "gold_gear"
+      }
+    },
+    {
+      "heroId": "ayumi",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.03,
+        "bodyScale": 0.98,
+        "weaponScale": 1.15,
+        "heightOffset": -7
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1500, "loop": true, "intensity": 1.1 },
+        "MOVE": { "durationMs": 220, "loop": true, "intensity": 1.15 },
+        "BASIC_ATTACK": { "durationMs": 300, "loop": false, "intensity": 1.0 },
+        "SKILL": { "durationMs": 500, "loop": false, "intensity": 1.2 },
+        "PASSIVE_EFFECT": { "durationMs": 460, "loop": false, "intensity": 1.25 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "robe",
+        "skinTone": "#fde6dc",
+        "hairStyle": "cat_witch_waves",
+        "hairColor": "#db2777",
+        "hairHighlight": "#f9a8d4",
+        "eyeColor": "#f472b6",
+        "eyeStyle": "bright",
+        "outfitStyle": "witch_robe",
+        "primaryColor": "#581c87",
+        "secondaryColor": "#ec4899",
+        "trimColor": "#fde047",
+        "headgear": "witch_hat_cat",
+        "backAccessory": "broom_cape",
+        "weaponKind": "grimoire_broom",
+        "weaponPrimary": "#7c2d12",
+        "weaponAccent": "#f472b6",
+        "motif": "cat_rune_r"
+      }
+    },
+    {
+      "heroId": "musa",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 0.98,
+        "weaponScale": 1.05,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1500, "loop": true, "intensity": 1.05 },
+        "MOVE": { "durationMs": 230, "loop": true, "intensity": 1.05 },
+        "BASIC_ATTACK": { "durationMs": 300, "loop": false, "intensity": 1.0 },
+        "SKILL": { "durationMs": 550, "loop": false, "intensity": 1.25 },
+        "PASSIVE_EFFECT": { "durationMs": 440, "loop": false, "intensity": 1.15 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "slender",
+        "skinTone": "#fde4d6",
+        "hairStyle": "idol_curls",
+        "hairColor": "#4338ca",
+        "hairHighlight": "#a5b4fc",
+        "eyeColor": "#818cf8",
+        "eyeStyle": "bright",
+        "outfitStyle": "idol_uniform",
+        "primaryColor": "#1e1b4b",
+        "secondaryColor": "#6366f1",
+        "trimColor": "#fde047",
+        "headgear": "star_hairpin",
+        "backAccessory": "music_aura",
+        "weaponKind": "music_crest",
+        "weaponPrimary": "#facc15",
+        "weaponAccent": "#818cf8",
+        "motif": "star_note"
+      }
+    },
+    {
+      "heroId": "alan",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.04,
+        "weaponScale": 1.12,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1400, "loop": true, "intensity": 1.0 },
+        "MOVE": { "durationMs": 220, "loop": true, "intensity": 1.1 },
+        "BASIC_ATTACK": { "durationMs": 310, "loop": false, "intensity": 1.1 },
+        "SKILL": { "durationMs": 540, "loop": false, "intensity": 1.25 },
+        "PASSIVE_EFFECT": { "durationMs": 480, "loop": false, "intensity": 1.25 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "male",
+        "bodySilhouette": "martial",
+        "skinTone": "#e8b996",
+        "hairStyle": "wild_desert",
+        "hairColor": "#27272a",
+        "hairHighlight": "#fb923c",
+        "eyeColor": "#f97316",
+        "eyeStyle": "fierce",
+        "outfitStyle": "desert_garb",
+        "primaryColor": "#7c2d12",
+        "secondaryColor": "#ea580c",
+        "trimColor": "#fbbf24",
+        "headgear": "none",
+        "backAccessory": "desert_cloak",
+        "weaponKind": "dual_scimitars",
+        "weaponPrimary": "#f97316",
+        "weaponAccent": "#fef08a",
+        "motif": "flame_dragon"
+      }
+    },
+    {
+      "heroId": "koichi",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.0,
+        "weaponScale": 1.22,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1500, "loop": true, "intensity": 0.95 },
+        "MOVE": { "durationMs": 240, "loop": true, "intensity": 1.0 },
+        "BASIC_ATTACK": { "durationMs": 320, "loop": false, "intensity": 1.05 },
+        "SKILL": { "durationMs": 540, "loop": false, "intensity": 1.25 },
+        "PASSIVE_EFFECT": { "durationMs": 420, "loop": false, "intensity": 1.05 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "male",
+        "bodySilhouette": "slender",
+        "skinTone": "#f6d4be",
+        "hairStyle": "neat_officer",
+        "hairColor": "#1e293b",
+        "hairHighlight": "#94a3b8",
+        "eyeColor": "#38bdf8",
+        "eyeStyle": "sharp",
+        "outfitStyle": "security_trench",
+        "primaryColor": "#1e293b",
+        "secondaryColor": "#475569",
+        "trimColor": "#38bdf8",
+        "headgear": "officer_cap",
+        "backAccessory": "none",
+        "weaponKind": "sniper_rifle",
+        "weaponPrimary": "#334155",
+        "weaponAccent": "#38bdf8",
+        "motif": "scope_crosshair"
+      }
+    },
+    {
+      "heroId": "olivia",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.0,
+        "weaponScale": 1.08,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1500, "loop": true, "intensity": 1.0 },
+        "MOVE": { "durationMs": 230, "loop": true, "intensity": 1.05 },
+        "BASIC_ATTACK": { "durationMs": 300, "loop": false, "intensity": 1.0 },
+        "SKILL": { "durationMs": 480, "loop": false, "intensity": 1.15 },
+        "PASSIVE_EFFECT": { "durationMs": 450, "loop": false, "intensity": 1.15 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "slender",
+        "skinTone": "#fde5d6",
+        "hairStyle": "nurse_bun",
+        "hairColor": "#047857",
+        "hairHighlight": "#6ee7b7",
+        "eyeColor": "#10b981",
+        "eyeStyle": "gentle",
+        "outfitStyle": "nurse_uniform",
+        "primaryColor": "#ecfdf5",
+        "secondaryColor": "#10b981",
+        "trimColor": "#34d399",
+        "headgear": "nurse_cap",
+        "backAccessory": "none",
+        "weaponKind": "crystal_syringe",
+        "weaponPrimary": "#e2e8f0",
+        "weaponAccent": "#34d399",
+        "motif": "medical_prism"
+      }
+    },
+    {
+      "heroId": "sakura",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.04,
+        "weaponScale": 1.05,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1350, "loop": true, "intensity": 1.05 },
+        "MOVE": { "durationMs": 215, "loop": true, "intensity": 1.15 },
+        "BASIC_ATTACK": { "durationMs": 290, "loop": false, "intensity": 1.15 },
+        "SKILL": { "durationMs": 500, "loop": false, "intensity": 1.25 },
+        "PASSIVE_EFFECT": { "durationMs": 400, "loop": false, "intensity": 1.15 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "martial",
+        "skinTone": "#fce0cf",
+        "hairStyle": "martial_ribbon",
+        "hairColor": "#9f1239",
+        "hairHighlight": "#fda4af",
+        "eyeColor": "#fb7185",
+        "eyeStyle": "fierce",
+        "outfitStyle": "martial_gi",
+        "primaryColor": "#4c0519",
+        "secondaryColor": "#fb7185",
+        "trimColor": "#e2e8f0",
+        "headgear": "sakura_ribbon",
+        "backAccessory": "scarf",
+        "weaponKind": "combat_gauntlets",
+        "weaponPrimary": "#fda4af",
+        "weaponAccent": "#e2e8f0",
+        "motif": "iron_petal"
+      }
+    },
+    {
+      "heroId": "babara",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 0.98,
+        "weaponScale": 1.05,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1550, "loop": true, "intensity": 1.0 },
+        "MOVE": { "durationMs": 235, "loop": true, "intensity": 1.05 },
+        "BASIC_ATTACK": { "durationMs": 300, "loop": false, "intensity": 1.0 },
+        "SKILL": { "durationMs": 520, "loop": false, "intensity": 1.2 },
+        "PASSIVE_EFFECT": { "durationMs": 440, "loop": false, "intensity": 1.15 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "robe",
+        "skinTone": "#fde6d8",
+        "hairStyle": "choir_braid",
+        "hairColor": "#d8b4fe",
+        "hairHighlight": "#f3e8ff",
+        "eyeColor": "#a855f7",
+        "eyeStyle": "gentle",
+        "outfitStyle": "choir_vestment",
+        "primaryColor": "#f8fafc",
+        "secondaryColor": "#a855f7",
+        "trimColor": "#fde047",
+        "headgear": "choir_veil",
+        "backAccessory": "music_aura",
+        "weaponKind": "magic_tome_t",
+        "weaponPrimary": "#fef08a",
+        "weaponAccent": "#c084fc",
+        "motif": "choir_tome_t"
+      }
+    },
+    {
+      "heroId": "angela",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.0,
+        "weaponScale": 1.12,
+        "heightOffset": -8
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1600, "loop": true, "intensity": 1.1 },
+        "MOVE": { "durationMs": 230, "loop": true, "intensity": 1.05 },
+        "BASIC_ATTACK": { "durationMs": 310, "loop": false, "intensity": 1.0 },
+        "SKILL": { "durationMs": 540, "loop": false, "intensity": 1.25 },
+        "PASSIVE_EFFECT": { "durationMs": 460, "loop": false, "intensity": 1.2 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "robe",
+        "skinTone": "#fef0e6",
+        "hairStyle": "angelic_long",
+        "hairColor": "#fef08a",
+        "hairHighlight": "#ffffff",
+        "eyeColor": "#38bdf8",
+        "eyeStyle": "gentle",
+        "outfitStyle": "angel_robe",
+        "primaryColor": "#f8fafc",
+        "secondaryColor": "#fde047",
+        "trimColor": "#38bdf8",
+        "headgear": "angel_halo",
+        "backAccessory": "angel_wings",
+        "weaponKind": "holy_staff",
+        "weaponPrimary": "#fde047",
+        "weaponAccent": "#f8fafc",
+        "motif": "holy_feathers"
+      }
+    },
+    {
+      "heroId": "akachi",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.06,
+        "weaponScale": 1.05,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1350, "loop": true, "intensity": 1.05 },
+        "MOVE": { "durationMs": 215, "loop": true, "intensity": 1.15 },
+        "BASIC_ATTACK": { "durationMs": 290, "loop": false, "intensity": 1.15 },
+        "SKILL": { "durationMs": 500, "loop": false, "intensity": 1.25 },
+        "PASSIVE_EFFECT": { "durationMs": 400, "loop": false, "intensity": 1.15 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "male",
+        "bodySilhouette": "martial",
+        "skinTone": "#f4cdb4",
+        "hairStyle": "headband_spiky",
+        "hairColor": "#18181b",
+        "hairHighlight": "#ef4444",
+        "eyeColor": "#ef4444",
+        "eyeStyle": "fierce",
+        "outfitStyle": "dojo_jacket",
+        "primaryColor": "#18181b",
+        "secondaryColor": "#dc2626",
+        "trimColor": "#f8fafc",
+        "headgear": "martial_headband",
+        "backAccessory": "none",
+        "weaponKind": "martial_fists",
+        "weaponPrimary": "#f8fafc",
+        "weaponAccent": "#ef4444",
+        "motif": "crimson_chi"
+      }
+    },
+    {
+      "heroId": "raiven",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 0.98,
+        "bodyScale": 1.12,
+        "weaponScale": 1.25,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1550, "loop": true, "intensity": 0.95 },
+        "MOVE": { "durationMs": 240, "loop": true, "intensity": 1.0 },
+        "BASIC_ATTACK": { "durationMs": 330, "loop": false, "intensity": 1.15 },
+        "SKILL": { "durationMs": 560, "loop": false, "intensity": 1.3 },
+        "PASSIVE_EFFECT": { "durationMs": 440, "loop": false, "intensity": 1.1 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 0.9 },
+        "DEFEAT": { "durationMs": 500, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "male",
+        "bodySilhouette": "armored",
+        "skinTone": "#eec4a6",
+        "hairStyle": "commander_swept",
+        "hairColor": "#475569",
+        "hairHighlight": "#cbd5e1",
+        "eyeColor": "#f59e0b",
+        "eyeStyle": "fierce",
+        "outfitStyle": "royal_armor",
+        "primaryColor": "#1e293b",
+        "secondaryColor": "#d97706",
+        "trimColor": "#fde047",
+        "headgear": "none",
+        "backAccessory": "commander_cape",
+        "weaponKind": "greatsword",
+        "weaponPrimary": "#cbd5e1",
+        "weaponAccent": "#f59e0b",
+        "motif": "royal_judgment"
+      }
+    },
+    {
+      "heroId": "captain",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.0,
+        "bodyScale": 1.1,
+        "weaponScale": 1.2,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1500, "loop": true, "intensity": 0.95 },
+        "MOVE": { "durationMs": 245, "loop": true, "intensity": 0.95 },
+        "BASIC_ATTACK": { "durationMs": 310, "loop": false, "intensity": 1.05 },
+        "SKILL": { "durationMs": 560, "loop": false, "intensity": 1.3 },
+        "PASSIVE_EFFECT": { "durationMs": 420, "loop": false, "intensity": 1.1 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 0.9 },
+        "DEFEAT": { "durationMs": 500, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "male",
+        "bodySilhouette": "armored",
+        "skinTone": "#f6d2bc",
+        "hairStyle": "tech_short",
+        "hairColor": "#1e3a8a",
+        "hairHighlight": "#60a5fa",
+        "eyeColor": "#3b82f6",
+        "eyeStyle": "sharp",
+        "outfitStyle": "exo_suit",
+        "primaryColor": "#172554",
+        "secondaryColor": "#2563eb",
+        "trimColor": "#93c5fd",
+        "headgear": "goggles",
+        "backAccessory": "laser_pack",
+        "weaponKind": "laser_cannon",
+        "weaponPrimary": "#334155",
+        "weaponAccent": "#38bdf8",
+        "motif": "cobalt_beam"
+      }
+    },
+    {
+      "heroId": "alice",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 1.02,
+        "bodyScale": 1.0,
+        "weaponScale": 1.1,
+        "heightOffset": -7
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1550, "loop": true, "intensity": 1.05 },
+        "MOVE": { "durationMs": 230, "loop": true, "intensity": 1.05 },
+        "BASIC_ATTACK": { "durationMs": 310, "loop": false, "intensity": 1.05 },
+        "SKILL": { "durationMs": 550, "loop": false, "intensity": 1.25 },
+        "PASSIVE_EFFECT": { "durationMs": 460, "loop": false, "intensity": 1.2 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 1.0 },
+        "DEFEAT": { "durationMs": 480, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "female",
+        "bodySilhouette": "noble",
+        "skinTone": "#fce8e2",
+        "hairStyle": "gothic_ringlets",
+        "hairColor": "#3b0764",
+        "hairHighlight": "#c084fc",
+        "eyeColor": "#e879f9",
+        "eyeStyle": "sharp",
+        "outfitStyle": "gothic_dress",
+        "primaryColor": "#1e1033",
+        "secondaryColor": "#7e22ce",
+        "trimColor": "#e9d5ff",
+        "headgear": "gothic_bonnet",
+        "backAccessory": "soul_threads",
+        "weaponKind": "soul_doll",
+        "weaponPrimary": "#581c87",
+        "weaponAccent": "#e879f9",
+        "motif": "violet_strings"
+      }
+    },
+    {
+      "heroId": "omega",
+      "normalVisual": {
+        "assetPath": null,
+        "fallbackStyle": "VECTOR_PORTRAIT",
+        "scale": 1,
+        "framing": "THREE_QUARTER"
+      },
+      "chibiVisual": {
+        "assetPath": null,
+        "fallbackStyle": "CHIBI_25D_RIG",
+        "headScale": 0.98,
+        "bodyScale": 1.15,
+        "weaponScale": 1.18,
+        "heightOffset": -6
+      },
+      "normalAnimations": { "idleGlow": true, "hoverZoom": true },
+      "chibiAnimations": {
+        "IDLE": { "durationMs": 1500, "loop": true, "intensity": 0.95 },
+        "MOVE": { "durationMs": 245, "loop": true, "intensity": 0.95 },
+        "BASIC_ATTACK": { "durationMs": 320, "loop": false, "intensity": 1.1 },
+        "SKILL": { "durationMs": 560, "loop": false, "intensity": 1.3 },
+        "PASSIVE_EFFECT": { "durationMs": 480, "loop": false, "intensity": 1.3 },
+        "HIT": { "durationMs": 240, "loop": false, "intensity": 0.9 },
+        "DEFEAT": { "durationMs": 500, "loop": false, "intensity": 1.0 }
+      },
+      "visualMetadata": {
+        "gender": "mecha",
+        "bodySilhouette": "mecha",
+        "skinTone": "#94a3b8",
+        "hairStyle": "mecha_crest",
+        "hairColor": "#334155",
+        "hairHighlight": "#22d3ee",
+        "eyeColor": "#06b6d4",
+        "eyeStyle": "visor",
+        "outfitStyle": "mecha_chassis",
+        "primaryColor": "#0f172a",
+        "secondaryColor": "#0891b2",
+        "trimColor": "#67e8f9",
+        "headgear": "mecha_antenna",
+        "backAccessory": "mecha_thrusters",
+        "weaponKind": "mecha_cannon",
+        "weaponPrimary": "#475569",
+        "weaponAccent": "#22d3ee",
+        "motif": "cyan_core"
+      }
+    }
+  ]
+}

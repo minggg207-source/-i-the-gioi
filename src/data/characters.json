@@ -1,0 +1,863 @@
+{
+  "emblems": [
+    {
+      "id": "emblem_truong_sinh",
+      "name": "Phù Chú Trường Sinh",
+      "triggerType": "AUTO",
+      "shortEffect": "+2 HP tối đa đầu trận",
+      "desc": "Tăng thêm +2 HP trực tiếp vào lượng máu cơ bản đầu trận."
+    },
+    {
+      "id": "emblem_mau_lanh",
+      "name": "Máu Lạnh",
+      "triggerType": "AUTO",
+      "shortEffect": "+1 ST đòn đánh/kỹ năng",
+      "desc": "Tăng thêm +1 sát thương trực tiếp vào đòn tấn công đơn thể đầu tiên mỗi lượt."
+    },
+    {
+      "id": "emblem_than_toc",
+      "name": "Bước Chân Thần Tốc",
+      "triggerType": "AUTO",
+      "shortEffect": "+1 bậc SPEED",
+      "desc": "Tăng trực tiếp +1 bậc SPEED (+2 SPEED hiệu dụng) suốt trận."
+    },
+    {
+      "id": "emblem_thu_tinh",
+      "name": "Thư Tình Ở Phương Xa",
+      "triggerType": "AUTO",
+      "shortEffect": "+1 độ bền Khiên/Giáp",
+      "desc": "Mỗi khi nhận khiên hoặc giáp ảo, độ bền tăng thêm +1."
+    },
+    {
+      "id": "emblem_doa_hoa",
+      "name": "Đóa Hoa Của Thiếu Nữ",
+      "triggerType": "AUTO",
+      "shortEffect": "+1 HP khi được hồi máu",
+      "desc": "Mỗi lần nhận hiệu ứng hồi phục HP sẽ được cộng thêm +1 HP."
+    },
+    {
+      "id": "emblem_ngoc_bang",
+      "name": "Ngọc Băng Tinh Khiết",
+      "triggerType": "AUTO",
+      "shortEffect": "Miễn khống chế 1 lần + 1 Giáp",
+      "desc": "Khi nhận hiệu ứng khống chế đầu tiên trong trận, lập tức miễn nhiễm và nhận 1 Giáp."
+    },
+    {
+      "id": "emblem_an_toan",
+      "name": "Cảm Giác An Toàn",
+      "triggerType": "AUTO",
+      "shortEffect": "50% bạo kích +1 ST khi còn đủ đồng đội",
+      "desc": "Khi cả 3 thành viên đội còn sống và có đồng đội gần trong 2 ô, đòn đánh có 50% tỷ lệ gây thêm +1 ST."
+    },
+    {
+      "id": "emblem_khuc_ca",
+      "name": "Khúc Ca Ngày Cũ",
+      "triggerType": "AUTO",
+      "shortEffect": "+10% tỷ lệ kích hoạt hiệu ứng",
+      "desc": "Tăng thêm +10% tỷ lệ trực tiếp vào xác suất kích hoạt của nội tại hoặc kỹ năng."
+    },
+    {
+      "id": "emblem_sao_doi_ngoi",
+      "name": "Thời Khắc Sao Đổi Ngôi",
+      "triggerType": "AUTO",
+      "shortEffect": "Miễn nhiễm sát thương đòn kết liễu đầu tiên",
+      "desc": "Bảo hộ chủ lực 1 lần mỗi trận khi đứng trước nguy cơ bị hạ gục (giữ lại 1 HP) kèm bất động 1 lượt."
+    },
+    {
+      "id": "emblem_hoa_hong_mau",
+      "name": "Hoa Hồng Máu",
+      "triggerType": "AUTO",
+      "shortEffect": "Hấp huyết +1 HP khi tung kỹ năng",
+      "desc": "Khi dùng kỹ năng gây sát thương, hồi phục +1 HP (tối đa +2 HP khi gây từ 2 ST trở lên)."
+    },
+    {
+      "id": "emblem_nhat_ky",
+      "name": "Nhật Ký Ma Pháp",
+      "triggerType": "AUTO",
+      "shortEffect": "Tích 3 tầng khống chế phản đòn 2 ST",
+      "desc": "Mỗi khi chịu hiệu ứng bất lợi tích 1 tầng Thần Chú; đủ 3 tầng phản đòn 2 ST vào kẻ địch gần nhất."
+    }
+  ],
+  "presets": [
+    {
+      "id": "preset_norman_classic",
+      "name": "Đội Hình Chuẩn Norman",
+      "teamA": ["butterfly", "raiven", "angela"],
+      "teamB": ["violet", "alan", "windy"]
+    },
+    {
+      "id": "preset_tactical_clash",
+      "name": "Thế Trận Biến Ảo & Hắc Hóa",
+      "teamA": ["ayumi", "akachi", "koichi"],
+      "teamB": ["alice", "omega", "musa"]
+    },
+    {
+      "id": "preset_speed_vs_tank",
+      "name": "Tốc Độ vs Phòng Tuyến",
+      "teamA": ["caroline", "skai", "babara"],
+      "teamB": ["captain", "sakura", "olivia"]
+    }
+  ],
+  "characters": [
+    {
+      "id": "butterfly",
+      "name": "Butterfly",
+      "shortCode": "BT",
+      "faction": "Thành phố Norman",
+      "role": "Sát thủ",
+      "maxHp": 14,
+      "baseSpeed": 17,
+      "weapon": "Kiếm đơn",
+      "basicAttack": {
+        "range": 1,
+        "damage": 1,
+        "label": "Chém Kiếm Đơn"
+      },
+      "passive": {
+        "name": "Ám Sát Liên Hoàn",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 0,
+        "targetType": "NONE",
+        "desc": "Hạ gục mục tiêu lập tức làm mới hồi chiêu Kiếm Vũ Bóng Đêm và nhận +1 bậc SPEED trong 1 lượt."
+      },
+      "skill": {
+        "name": "Kiếm Vũ Bóng Đêm",
+        "cooldown": 2,
+        "range": 2,
+        "targetType": "ENEMY",
+        "damage": 3,
+        "subsequentDamage": 2,
+        "dashToTarget": true,
+        "effectKind": "FIRST_BURST_DASH",
+        "desc": "Lao áp sát mục tiêu (tầm 2 ô) gây 3 ST ở lần đầu sử dụng, các lần sau gây 2 ST."
+      },
+      "signatureItem": {
+        "name": "Đoản Kiếm Anh Đào",
+        "shortEffect": "Miễn khống chế toàn trận",
+        "desc": "Trong suốt trận đấu, Butterfly nhận hiệu ứng Miễn khống chế hoàn toàn."
+      },
+      "recommendedEmblemId": "emblem_mau_lanh",
+      "accentColor": "#38bdf8"
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "shortCode": "VL",
+      "faction": "Thành phố Norman",
+      "role": "Sát thủ / Xạ thủ",
+      "maxHp": 14,
+      "baseSpeed": 16,
+      "weapon": "Súng đơn",
+      "basicAttack": {
+        "range": 3,
+        "damage": 1,
+        "label": "Bắn Súng Đơn"
+      },
+      "passive": {
+        "name": "Súng Dây / Truy Kích",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 0,
+        "targetType": "NONE",
+        "desc": "Khi hạ gục kẻ địch, Violet nhận trạng thái Hút máu (+1 HP mỗi đòn đánh trong 2 lượt) và +1 bậc SPEED (1 lượt)."
+      },
+      "skill": {
+        "name": "Bí Kíp Luyện Súng",
+        "cooldown": 1,
+        "range": 3,
+        "targetType": "ENEMY",
+        "damage": 1,
+        "damageCycle": [1, 2, 3],
+        "effectKind": "CYCLE_GUNSLINGER",
+        "desc": "Nhào lộn nhận +1 bậc SPEED (1 lượt) và xả đạn gây sát thương theo chu kỳ 1 → 2 → 3 ST rồi lặp lại."
+      },
+      "signatureItem": {
+        "name": "Hộp Đạn Hoa Hồng Đen",
+        "shortEffect": "Hút máu +1 lượt & phát sau skill +1 ST",
+        "desc": "Hút máu từ nội tại kéo dài thêm 1 lượt (+1 HP); phát bắn đầu tiên sau Bí Kíp Luyện Súng gây thêm +1 ST."
+      },
+      "recommendedEmblemId": "emblem_than_toc",
+      "accentColor": "#a855f7"
+    },
+    {
+      "id": "caroline",
+      "name": "Caroline",
+      "shortCode": "CR",
+      "faction": "Thành phố Norman",
+      "role": "Sát thủ cận chiến",
+      "maxHp": 14,
+      "baseSpeed": 15,
+      "weapon": "Súng Shotgun",
+      "basicAttack": {
+        "range": 1,
+        "damage": 1,
+        "label": "Bắn Cận Chiến"
+      },
+      "passive": {
+        "name": "Dẻo Dai",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 0,
+        "targetType": "NONE",
+        "desc": "Phản xạ linh hoạt giúp Caroline có 25% xác suất né tránh hoàn toàn đòn tấn công từ kẻ địch."
+      },
+      "skill": {
+        "name": "Vũ Điệu Tử Thần",
+        "cooldown": 2,
+        "range": 2,
+        "targetType": "ENEMY",
+        "damage": 3,
+        "dashToTarget": true,
+        "effectKind": "SHOTGUN_DASH",
+        "desc": "Lao thẳng áp sát mục tiêu (tầm 2 ô) và nã shotgun cận chiến gây 3 ST."
+      },
+      "signatureItem": {
+        "name": "Khẩu Shotgun Khảm Kim Cương",
+        "shortEffect": "Né tránh +1 ST đòn kế & skill tạo 1 Giáp",
+        "desc": "Né tránh thành công từ Dẻo Dai tăng +1 ST cho đòn đánh kế; dùng Vũ Điệu Tử Thần nhận 1 Giáp."
+      },
+      "recommendedEmblemId": "emblem_mau_lanh",
+      "accentColor": "#f43f5e"
+    },
+    {
+      "id": "skai",
+      "name": "Skai",
+      "shortCode": "SK",
+      "faction": "Thành phố Norman",
+      "role": "Xạ thủ",
+      "maxHp": 13,
+      "baseSpeed": 15,
+      "weapon": "Súng đôi",
+      "basicAttack": {
+        "range": 3,
+        "damage": 1,
+        "label": "Bắn Súng Đôi"
+      },
+      "passive": {
+        "name": "Bắn Đôi Linh Hoạt",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 0,
+        "targetType": "NONE",
+        "desc": "Duy trì chuỗi sát thương Mưa Đạn Nhào Lộn liên tục ngay cả khi vừa di chuyển trong lượt."
+      },
+      "skill": {
+        "name": "Mưa Đạn Nhào Lộn",
+        "cooldown": 1,
+        "range": 3,
+        "targetType": "ENEMY",
+        "damage": 1,
+        "damageCycle": [1, 2, 3],
+        "effectKind": "CYCLE_GUNSLINGER",
+        "desc": "Nhào lộn xả đạn súng đôi tầm xa theo chuỗi 1 → 2 → 3 ST rồi lặp lại."
+      },
+      "signatureItem": {
+        "name": "Móc Khóa Dây Cáp Bạc",
+        "shortEffect": "Mốc 3 ST bắn thêm 1 ST kẻ gần & xuyên giáp",
+        "desc": "Ở phát bắn mốc 3 ST của Mưa Đạn Nhào Lộn, bắn thêm 1 đạn phụ 1 ST lên kẻ địch lân cận."
+      },
+      "recommendedEmblemId": "emblem_truong_sinh",
+      "accentColor": "#0ea5e9"
+    },
+    {
+      "id": "windy",
+      "name": "Windy",
+      "shortCode": "WD",
+      "faction": "Thành phố Norman",
+      "role": "Trợ thủ",
+      "maxHp": 14,
+      "baseSpeed": 15,
+      "weapon": "Phong thuật tự nhiên",
+      "basicAttack": {
+        "range": 3,
+        "damage": 1,
+        "label": "Luồng Gió Nhẹ"
+      },
+      "passive": {
+        "name": "Gió Thuận Hòa",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 2,
+        "targetType": "NONE",
+        "desc": "Đầu mỗi vòng, đồng đội đứng trong phạm vi 2 ô quanh Windy được tăng +1 bậc SPEED (+2 SPEED hiệu dụng) trong 1 lượt."
+      },
+      "skill": {
+        "name": "Thì Thầm Của Gió",
+        "cooldown": 2,
+        "range": 3,
+        "targetType": "ENEMY",
+        "damage": 1,
+        "pushDistance": 1,
+        "effectKind": "WIND_PUSH",
+        "desc": "Điều khiển luồng gió gây 1 ST và đẩy lùi mục tiêu ra xa 1 ô."
+      },
+      "signatureItem": {
+        "name": "Chuông Gió Bạc Đại Ngàn",
+        "shortEffect": "Đầu trận buff 1 Giáp & Thì Thầm đẩy 2 ô + Làm chậm",
+        "desc": "Đồng đội hưởng Gió Thuận Hòa nhận 1 Giáp đầu trận; Thì Thầm Của Gió đẩy thêm 1 ô và gây Làm chậm (-1 bậc SPEED)."
+      },
+      "recommendedEmblemId": "emblem_thu_tinh",
+      "accentColor": "#2dd4bf"
+    },
+    {
+      "id": "upmax",
+      "name": "Upmax",
+      "shortCode": "UM",
+      "faction": "Thành phố Norman",
+      "role": "Xạ thủ / Pháp sư công nghệ",
+      "maxHp": 13,
+      "baseSpeed": 14,
+      "weapon": "02 xe robot biến hình & vũ khí cá nhân",
+      "basicAttack": {
+        "range": 3,
+        "damage": 1,
+        "label": "Bắn Vũ Khí Cá Nhân"
+      },
+      "passive": {
+        "name": "Thiên Tài",
+        "type": "ACTIVE",
+        "cooldown": 2,
+        "range": 2,
+        "targetType": "EMPTY_TILE",
+        "desc": "Chủ động: Chuyển đổi robot để nhảy tới ô trống trong tầm 2 ô, nhận +1 bậc SPEED (1 lượt) và 1 Giáp."
+      },
+      "skill": {
+        "name": "Công Nghệ Tân Tiến",
+        "cooldown": 2,
+        "range": 3,
+        "targetType": "ENEMY",
+        "damage": 3,
+        "effectKind": "TURRET_BURST",
+        "desc": "Triển khai trụ súng robot bắn mục tiêu gây 2 ST và bắn bồi vũ khí cá nhân 1 ST (tổng 3 ST)."
+      },
+      "signatureItem": {
+        "name": "Mỏ Lết Vàng Khởi Nguyên",
+        "shortEffect": "Thiên Tài hồi +1 HP & phối hợp trụ tăng 4 ST",
+        "desc": "Kích hoạt Thiên Tài hồi +1 HP; khi trụ súng và Upmax cùng bắn, sát thương cá nhân tăng lên 2 ST (tổng 4 ST)."
+      },
+      "recommendedEmblemId": "emblem_truong_sinh",
+      "accentColor": "#fbbf24"
+    },
+    {
+      "id": "ayumi",
+      "name": "Ayumi",
+      "shortCode": "AY",
+      "faction": "Thành phố Norman",
+      "role": "Pháp sư",
+      "maxHp": 13,
+      "baseSpeed": 14,
+      "weapon": "Cây chổi bay & Sách Ma Thuật Ký Tự R",
+      "basicAttack": {
+        "range": 2,
+        "damage": 1,
+        "label": "Tia Phép Mèo"
+      },
+      "passive": {
+        "name": "Chơi Đùa",
+        "type": "ACTIVE",
+        "cooldown": 2,
+        "range": 3,
+        "targetType": "ALLY",
+        "desc": "Chủ động: Lao tới hoán đổi vị trí với 1 đồng đội trong tầm 3 ô và hồi phục +2 HP cho đồng đội đó."
+      },
+      "skill": {
+        "name": "Ma Pháp Meo Meo",
+        "cooldown": 2,
+        "range": 3,
+        "targetType": "ENEMY",
+        "damage": 1,
+        "statusApplied": "STUN",
+        "statusDuration": 1,
+        "effectKind": "STUN_BOLT",
+        "desc": "Niệm chú bắn cầu phép gây 1 ST và làm Choáng kẻ địch trong 1 lượt."
+      },
+      "signatureItem": {
+        "name": "Chổi Bay Sao Đêm & Quyển R Cổ",
+        "shortEffect": "Chơi Đùa nhận 2 Giáp & cầu phép nảy thêm 1 địch",
+        "desc": "Sau Chơi Đùa nhận 2 Giáp ảo; Ma Pháp Meo Meo nảy sang 1 kẻ địch gần mục tiêu gây 1 ST phụ."
+      },
+      "recommendedEmblemId": "emblem_doa_hoa",
+      "accentColor": "#ec4899"
+    },
+    {
+      "id": "musa",
+      "name": "Musa",
+      "shortCode": "MS",
+      "faction": "Thành phố Norman",
+      "role": "Pháp sư / Trợ thủ",
+      "maxHp": 13,
+      "baseSpeed": 13,
+      "weapon": "Huy hiệu Âm nhạc / Sóng âm",
+      "basicAttack": {
+        "range": 2,
+        "damage": 1,
+        "label": "Sóng Âm Cơ Bản"
+      },
+      "passive": {
+        "name": "Hòa Âm",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 2,
+        "targetType": "NONE",
+        "desc": "Sau khi thi triển kỹ năng, phát sóng siêu âm vào kẻ địch gần nhất trong 2 ô gây 2 ST và đẩy lùi 1 ô."
+      },
+      "skill": {
+        "name": "Khúc Hát Sao Trời",
+        "cooldown": 2,
+        "range": 3,
+        "targetType": "ENEMY_OR_TILE",
+        "damage": 2,
+        "aoeCross": true,
+        "effectKind": "STARFALL_AOE",
+        "desc": "Triệu hồi mưa sao băng diện rộng (ô mục tiêu và các ô kề) gây 2 ST và tiếp tục rơi thêm 1 đợt 2 ST cuối vòng."
+      },
+      "signatureItem": {
+        "name": "Dây Đeo Nhạc Vàng Sao Băng",
+        "shortEffect": "Hòa Âm +1 ST & Khúc Hát hồi +1 HP đồng đội",
+        "desc": "Hòa Âm gây thêm +1 ST; mỗi đợt Khúc Hát Sao Trời hồi +1 HP cho đồng đội thấp máu nhất."
+      },
+      "recommendedEmblemId": "emblem_truong_sinh",
+      "accentColor": "#818cf8"
+    },
+    {
+      "id": "alan",
+      "name": "Alan",
+      "shortCode": "AL",
+      "faction": "Thành phố Norman",
+      "role": "Đấu sĩ",
+      "maxHp": 15,
+      "baseSpeed": 13,
+      "weapon": "Song kiếm",
+      "basicAttack": {
+        "range": 1,
+        "damage": 1,
+        "label": "Song Kiếm Trảm"
+      },
+      "passive": {
+        "name": "Long Ấn",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 0,
+        "targetType": "NONE",
+        "desc": "Tích đủ 3 Long Ấn qua đòn đánh/kỹ năng sẽ triệu hồi rồng gây 2 ST diện rộng + Choáng (1 lượt) và hồi +2 HP cho Alan."
+      },
+      "skill": {
+        "name": "Long Truy Ảnh Kiếm",
+        "cooldown": 1,
+        "range": 2,
+        "targetType": "ENEMY",
+        "damage": 2,
+        "dashToTarget": true,
+        "effectKind": "DRAGON_DASH",
+        "desc": "Lướt tới chém mục tiêu gây 2 ST (+1 ST mỗi lần đã kích hoạt Long Ấn) và tích 1 Long Ấn."
+      },
+      "signatureItem": {
+        "name": "Song Kiếm Sa Mạc Lửa",
+        "shortEffect": "Long Ấn chỉ cần 2 dấu ấn",
+        "desc": "Long Ấn kích hoạt ở mốc 2 dấu ấn thay vì 3 dấu ấn như mặc định."
+      },
+      "recommendedEmblemId": "emblem_doa_hoa",
+      "accentColor": "#f97316"
+    },
+    {
+      "id": "koichi",
+      "name": "Koichi",
+      "shortCode": "KC",
+      "faction": "Thành phố Norman",
+      "role": "Xạ thủ",
+      "maxHp": 13,
+      "baseSpeed": 12,
+      "weapon": "Súng bắn tỉa & Bom bẫy",
+      "basicAttack": {
+        "range": 3,
+        "damage": 1,
+        "label": "Bắn Kiểm Soát"
+      },
+      "passive": {
+        "name": "Cảnh Giác",
+        "type": "ACTIVE",
+        "cooldown": 2,
+        "range": 2,
+        "targetType": "EMPTY_TILE",
+        "desc": "Chủ động: Đặt 1 bom bẫy trên ô trống trong tầm 2 ô (tối đa 1 bẫy); kẻ địch bước vào chịu 2 ST."
+      },
+      "skill": {
+        "name": "Thiện Xạ",
+        "cooldown": 2,
+        "range": 4,
+        "targetType": "ENEMY",
+        "damage": 4,
+        "effectKind": "SNIPER_SHOT",
+        "desc": "Khai hỏa viên đạn bắn tỉa tầm xa (4 ô) gây 4 ST (tối đa 3 viên/trận; hạ gục địch hồi lại 1 viên)."
+      },
+      "signatureItem": {
+        "name": "Ống Ngắm Bạc Cảnh Giác",
+        "shortEffect": "Đặt 2 bẫy + Làm chậm & đạn 3 xuyên giáp",
+        "desc": "Đặt tối đa 2 bom bẫy kèm Làm chậm (-1 bậc SPEED); phát đạn thứ 3 của Thiện Xạ gây Sát thương chuẩn."
+      },
+      "recommendedEmblemId": "emblem_truong_sinh",
+      "accentColor": "#64748b"
+    },
+    {
+      "id": "olivia",
+      "name": "Olivia",
+      "shortCode": "OL",
+      "faction": "Thành phố Norman",
+      "role": "Trợ thủ",
+      "maxHp": 14,
+      "baseSpeed": 12,
+      "weapon": "Dụng cụ y tế / Dược thuật",
+      "basicAttack": {
+        "range": 2,
+        "damage": 1,
+        "label": "Phi Tiêm Dược"
+      },
+      "passive": {
+        "name": "Y Đức / Cấp Cứu",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 2,
+        "targetType": "NONE",
+        "desc": "Đầu lượt của Olivia, hồi +1 HP cho đồng đội thấp máu nhất trong phạm vi 2 ô (tăng thêm +1 HP nếu đang dưới 50% máu)."
+      },
+      "skill": {
+        "name": "Đạn May Mắn",
+        "cooldown": 2,
+        "range": 3,
+        "targetType": "ENEMY",
+        "damage": 1,
+        "effectKind": "LUCKY_SHOT",
+        "desc": "Bắn dược đạn gây 1 ST và ngẫu nhiên 1 trong 3 hiệu ứng: Choáng (1 lượt), Tê liệt (1 lượt) hoặc Làm chậm (-2 bậc SPEED)."
+      },
+      "signatureItem": {
+        "name": "Ống Tiêm Tinh Thể Bạc",
+        "shortEffect": "Cấp Cứu hồi +1 HP & Đạn May Mắn +1 ST",
+        "desc": "Cấp Cứu hồi thêm +1 HP; Đạn May Mắn gây thêm +1 ST và kéo dài Làm chậm thêm 1 lượt."
+      },
+      "recommendedEmblemId": "emblem_doa_hoa",
+      "accentColor": "#34d399"
+    },
+    {
+      "id": "sakura",
+      "name": "Sakura",
+      "shortCode": "SA",
+      "faction": "Thành phố Norman",
+      "role": "Đấu sĩ",
+      "maxHp": 15,
+      "baseSpeed": 12,
+      "weapon": "Quyền cước cận chiến",
+      "basicAttack": {
+        "range": 1,
+        "damage": 1,
+        "label": "Liên Quyền Nhanh"
+      },
+      "passive": {
+        "name": "Ý Chí Thép",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 0,
+        "targetType": "NONE",
+        "desc": "Bị thương càng nhiều uy lực càng mạnh: dưới 67% HP tăng +1 ST, dưới 35% HP tăng +2 ST cho đòn đánh."
+      },
+      "skill": {
+        "name": "Quyền Cước Liên Hoàn",
+        "cooldown": 2,
+        "range": 1,
+        "targetType": "ENEMY",
+        "damage": 3,
+        "statusApplied": "STUN",
+        "statusDuration": 1,
+        "effectKind": "MARTIAL_STUN",
+        "desc": "Tung chuỗi đòn quyền cước cận chiến gây 3 ST và làm Choáng kẻ địch 1 lượt."
+      },
+      "signatureItem": {
+        "name": "Băng Tay Hoa Anh Đào Thép",
+        "shortEffect": "Dưới 50% HP +1 ST & đánh mục tiêu Choáng +1 ST",
+        "desc": "Dưới 50% HP nhận thêm +1 ST; Quyền Cước Liên Hoàn đánh mục tiêu Choáng/Tê liệt bồi thêm 1 ST."
+      },
+      "recommendedEmblemId": "emblem_ngoc_bang",
+      "accentColor": "#fb7185"
+    },
+    {
+      "id": "babara",
+      "name": "Babara",
+      "shortCode": "BB",
+      "faction": "Thành phố Norman",
+      "role": "Trợ thủ / Pháp sư",
+      "maxHp": 14,
+      "baseSpeed": 11,
+      "weapon": "Sách Ma Thuật Ký Tự T",
+      "basicAttack": {
+        "range": 2,
+        "damage": 1,
+        "label": "Chú Âm Nhẹ"
+      },
+      "passive": {
+        "name": "Giai Điệu Chữa Lành",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 2,
+        "targetType": "NONE",
+        "desc": "Mỗi khi Babara dùng kỹ năng gây sát thương, tự động tạo sóng hồi +1 HP cho bản thân và đồng đội trong 2 ô."
+      },
+      "skill": {
+        "name": "Nốt Nhạc Nhảy Múa",
+        "cooldown": 2,
+        "range": 3,
+        "targetType": "ENEMY",
+        "damage": 1,
+        "effectKind": "MUSIC_BOUNCE",
+        "desc": "Tạo nốt nhạc tấn công tối đa 2 kẻ địch gần nhau gây 1 ST + Làm chậm (-1 bậc SPEED); mỗi lần thứ 3 hồi thêm +3 HP cho đồng đội."
+      },
+      "signatureItem": {
+        "name": "Thiên Âm Nhã Tập",
+        "shortEffect": "Ghi nhớ HP đã hồi và bộc phát sát thương sau 3 lượt",
+        "desc": "Mỗi lần hồi máu tích lũy Nốt Nhạc Lơ Lửng, sau 3 lượt phát nổ gây sát thương lên kẻ địch gần nhất."
+      },
+      "recommendedEmblemId": "emblem_doa_hoa",
+      "accentColor": "#c084fc"
+    },
+    {
+      "id": "angela",
+      "name": "Angela",
+      "shortCode": "AG",
+      "faction": "Thành phố Norman",
+      "role": "Trợ thủ / Pháp sư",
+      "maxHp": 14,
+      "baseSpeed": 11,
+      "weapon": "Thánh quang Thiên Sứ",
+      "basicAttack": {
+        "range": 2,
+        "damage": 1,
+        "label": "Tia Thánh Quang"
+      },
+      "passive": {
+        "name": "Con Đường Ánh Sáng & Phán Quyết",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 0,
+        "targetType": "NONE",
+        "desc": "Tạo vệt Thánh Quang (đồng đội đi qua hồi +2 HP, địch bước lên chịu 1 ST). Khi bị hạ gục, đáp trả 2/3 sát thương lên kẻ kết liễu."
+      },
+      "skill": {
+        "name": "Kết Giới Bảo Hộ",
+        "cooldown": 2,
+        "range": 3,
+        "targetType": "ALLY_OR_SELF",
+        "damage": 0,
+        "shieldAmount": 2,
+        "effectKind": "HOLY_SHIELD",
+        "desc": "Ban lớp lá chắn ánh sáng (2 Giáp) bảo vệ bản thân hoặc đồng đội và kích hoạt vệt Con Đường Ánh Sáng tại ô đứng."
+      },
+      "signatureItem": {
+        "name": "Vương Miện Thánh Quang Bị Phong Ấn",
+        "shortEffect": "Kết Giới 3 Giáp, vệt hồi +3 HP & đáp trả 100%",
+        "desc": "Vệt ánh sáng hồi +3 HP & Làm chậm địch; Kết Giới tăng lên 3 Giáp và đáp trả 100% sát thương kết liễu."
+      },
+      "recommendedEmblemId": "emblem_thu_tinh",
+      "accentColor": "#fde047"
+    },
+    {
+      "id": "akachi",
+      "name": "Akachi",
+      "shortCode": "AK",
+      "faction": "Thành phố Norman",
+      "role": "Đấu sĩ",
+      "maxHp": 15,
+      "baseSpeed": 11,
+      "weapon": "Triệt Quyền Đạo (Tay không)",
+      "basicAttack": {
+        "range": 1,
+        "damage": 1,
+        "label": "Đòn Triệt Quyền"
+      },
+      "passive": {
+        "name": "Ý Chí Thép",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 0,
+        "targetType": "NONE",
+        "desc": "Càng mất nhiều máu, uy lực võ thuật càng mạnh: dưới 67% HP tăng +1 ST, dưới 35% HP tăng +2 ST."
+      },
+      "skill": {
+        "name": "Quyền Cước Triệt Quyền Đạo",
+        "cooldown": 2,
+        "range": 1,
+        "targetType": "ENEMY",
+        "damage": 3,
+        "statusApplied": "STUN",
+        "statusDuration": 1,
+        "effectKind": "MARTIAL_STUN",
+        "desc": "Tung chuỗi đòn Triệt Quyền Đạo cận chiến gây 3 ST và làm Choáng kẻ địch 1 lượt."
+      },
+      "signatureItem": {
+        "name": "Băng Quấn Tay Vô Ảnh",
+        "shortEffect": "Dưới 50% HP +1 ST & kỹ năng phá 1 lớp Giáp",
+        "desc": "Dưới 50% HP tăng +1 ST; Quyền Cước Triệt Quyền Đạo phá hủy trực tiếp 1 lớp Giáp trước khi gây sát thương."
+      },
+      "recommendedEmblemId": "emblem_ngoc_bang",
+      "accentColor": "#ef4444"
+    },
+    {
+      "id": "raiven",
+      "name": "Raiven",
+      "shortCode": "RV",
+      "faction": "Thành phố Norman",
+      "role": "Đấu sĩ / Đỡ đòn",
+      "maxHp": 15,
+      "baseSpeed": 10,
+      "weapon": "Trọng kiếm lớn",
+      "basicAttack": {
+        "range": 1,
+        "damage": 1,
+        "label": "Trảm Trọng Kiếm"
+      },
+      "passive": {
+        "name": "Tập Trung",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 0,
+        "targetType": "NONE",
+        "desc": "Khi vào trạng thái hành quân bằng Nhát Chém Phán Quyết, Raiven miễn nhiễm khống chế và giảm 1 ST nhận vào trong 1 lượt."
+      },
+      "skill": {
+        "name": "Nhát Chém Phán Quyết",
+        "cooldown": 2,
+        "range": 2,
+        "targetType": "ENEMY",
+        "damage": 3,
+        "trueDamage": true,
+        "dashToTarget": true,
+        "statusApplied": "STUN",
+        "statusDuration": 1,
+        "effectKind": "JUDGMENT_CLEAVE",
+        "desc": "Nhận +1 bậc SPEED (1 lượt), lao tới bổ trọng kiếm gây 3 Sát thương chuẩn (xuyên giáp) và Choáng 1 lượt."
+      },
+      "signatureItem": {
+        "name": "Đại Trọng Kiếm Kỷ Cương",
+        "shortEffect": "Hành quân nhận 2 Giáp & chém lan 1 ST chuẩn",
+        "desc": "Khi hành quân nhận thêm 2 Giáp ảo; Nhát Chém Phán Quyết gây lan 1 Sát thương chuẩn sang kẻ địch đứng cạnh."
+      },
+      "recommendedEmblemId": "emblem_truong_sinh",
+      "accentColor": "#f59e0b"
+    },
+    {
+      "id": "captain",
+      "name": "Captain",
+      "shortCode": "CP",
+      "faction": "Thành phố Norman",
+      "role": "Đỡ đòn / Xạ thủ",
+      "maxHp": 15,
+      "baseSpeed": 8,
+      "weapon": "Đại bác laser / Balo cơ khí",
+      "basicAttack": {
+        "range": 2,
+        "damage": 1,
+        "label": "Xung Nhịp Laser"
+      },
+      "passive": {
+        "name": "Đồng Hành",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 2,
+        "targetType": "NONE",
+        "desc": "Ở gần đồng đội (2 ô): nhận 2 Giáp mỗi vòng nhưng -1 bậc SPEED. Khi có đồng đội ngã xuống: tăng +1 bậc SPEED và +1 ST Đại Bác Laser."
+      },
+      "skill": {
+        "name": "Đại Bác Laser",
+        "cooldown": 2,
+        "range": 4,
+        "targetType": "ENEMY",
+        "damage": 2,
+        "effectKind": "LASER_CANNON",
+        "desc": "Oanh tạc mục tiêu từ xa (tầm 4 ô) gây 2 ST cơ bản, tăng +1 ST cho mỗi đồng đội đã ngã xuống."
+      },
+      "signatureItem": {
+        "name": "Lõi Năng Lượng Laser Phản Ứng",
+        "shortEffect": "+2 Giáp đồng đội & Đại Bác khởi điểm 3 ST xuyên 2 mục tiêu",
+        "desc": "Tăng +2 Giáp khi có đồng đội gần; Đại Bác Laser tăng +1 ST gốc (3 ST) và xuyên qua 2 mục tiêu khi có đồng đội ngã xuống."
+      },
+      "recommendedEmblemId": "emblem_thu_tinh",
+      "accentColor": "#3b82f6"
+    },
+    {
+      "id": "alice",
+      "name": "Alice",
+      "shortCode": "AC",
+      "faction": "Thành phố Norman (Bộ Kit Dạ Hồn v1.5)",
+      "role": "Đỡ đòn / Pháp sư",
+      "maxHp": 15,
+      "baseSpeed": 8,
+      "weapon": "Ảo ảnh & Chỉ linh hồn",
+      "basicAttack": {
+        "range": 2,
+        "damage": 1,
+        "label": "Chỉ Hắc Ám"
+      },
+      "passive": {
+        "name": "Khế Ước Sinh Mệnh",
+        "type": "AUTO",
+        "cooldown": 0,
+        "range": 0,
+        "targetType": "NONE",
+        "desc": "Chưa dùng kỹ năng: miễn sát thương/khống chế (tối đa 3 lượt đầu). Đang tích tầng: giảm 1/2 sát thương. Đã gọi Hình nhân: chuyển sát thương đơn thể sang Hình nhân gánh thay."
+      },
+      "skill": {
+        "name": "Khâu Vá Linh Hồn",
+        "cooldown": 1,
+        "range": 3,
+        "targetType": "ENEMY",
+        "damage": 1,
+        "effectKind": "SOUL_STITCH",
+        "desc": "Gây 1 ST và tích 1 tầng Ghen Tị. Đủ 3 tầng triệu hồi 1 Hình nhân (7 HP, tối đa 2 lần/trận) tự tấn công 1 ST & đẩy lùi."
+      },
+      "signatureItem": {
+        "name": "Khế Ước Búp Bê Hắc Ám",
+        "shortEffect": "Chỉ cần 2 tầng Ghen Tị & Hình nhân có 9 HP",
+        "desc": "Rút ngắn ngưỡng triệu hồi Hình nhân xuống 2 tầng Ghen Tị và tăng máu Hình nhân lên 9 HP."
+      },
+      "recommendedEmblemId": "emblem_truong_sinh",
+      "accentColor": "#9333ea"
+    },
+    {
+      "id": "omega",
+      "name": "Omega",
+      "shortCode": "OM",
+      "faction": "Thành phố Norman",
+      "role": "Đỡ đòn / Đấu sĩ",
+      "maxHp": 15,
+      "baseSpeed": 7,
+      "weapon": "Cơ thể cơ khí biến hình",
+      "basicAttack": {
+        "range": 1,
+        "damage": 1,
+        "label": "Nắm Đấm / Súng Trụ"
+      },
+      "passive": {
+        "name": "Biến Đổi",
+        "type": "ACTIVE",
+        "cooldown": 1,
+        "range": 0,
+        "targetType": "SELF",
+        "desc": "Chủ động: Chuyển đổi giữa Chế độ Hủy Diệt (cận chiến, +1 bậc SPEED) và Chế độ Phòng Thủ (tầm bắn 3 ô, nhận 2 Giáp)."
+      },
+      "skill": {
+        "name": "Linh Hoạt Chế Độ",
+        "cooldown": 2,
+        "range": 1,
+        "targetType": "ENEMY",
+        "damage": 2,
+        "effectKind": "OMEGA_FORM_SKILL",
+        "desc": "Hủy Diệt: Càn quét gây 2 ST + Choáng 1 lượt lên kẻ địch gần. Phòng Thủ: Bắn trụ súng tầm 3 ô gây 2 ST và nhận 2 Giáp."
+      },
+      "signatureItem": {
+        "name": "Lõi Cảm Biến Vệ Binh Cổ Đại",
+        "shortEffect": "Biến Đổi hồi +1 HP & tăng uy lực cả 2 chế độ",
+        "desc": "Mỗi lần Biến Đổi hồi +1 HP; Hủy Diệt gây thêm +1 ST mục tiêu chính; Phòng Thủ tạo 2 Giáp và bắn 2 phát."
+      },
+      "recommendedEmblemId": "emblem_thu_tinh",
+      "accentColor": "#06b6d4"
+    }
+  ]
+}

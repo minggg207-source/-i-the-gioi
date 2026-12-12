@@ -1,0 +1,6 @@
+{
+  "name": "Norman RPG",
+  "description": "2D Turn-Based Tactical RPG on a 3x8 grid featuring Hybrid Speed Initiative, 19 Norman heroes, 1V1 vs AI and 3V3 Multiplayer modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

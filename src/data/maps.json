@@ -1,0 +1,27 @@
+{
+  "maps": [
+    {
+      "id": "norman_pillars_3x8",
+      "name": "Quảng Trường Trung Tâm Norman",
+      "description": "Đấu trường chiến thuật 3 hàng × 8 cột với 2 trụ đá chắn đường đối xứng giúp che chắn và chia cắt đội hình.",
+      "rows": 3,
+      "cols": 8,
+      "teamADeployCols": [0, 1],
+      "teamBDeployCols": [6, 7],
+      "obstacles": [
+        { "row": 0, "col": 3, "label": "Trụ Đá Bắc" },
+        { "row": 2, "col": 4, "label": "Trụ Đá Nam" }
+      ]
+    },
+    {
+      "id": "norman_open_3x8",
+      "name": "Sân Tập Học Viện Hoàng Gia",
+      "description": "Mặt sân phẳng 3 hàng × 8 cột không chướng ngại vật, tối ưu cho đấu trí tốc độ và khống chế trực diện.",
+      "rows": 3,
+      "cols": 8,
+      "teamADeployCols": [0, 1],
+      "teamBDeployCols": [6, 7],
+      "obstacles": []
+    }
+  ]
+}
