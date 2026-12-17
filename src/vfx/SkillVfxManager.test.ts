@@ -2,23 +2,17 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { CharacterDatabase } from '../engine/database/CharacterDatabase';
 import { SkillVfxManager } from './SkillVfxManager';
-import {
-  getButterflyTextureKeys,
-  isHighCraftPrototypeHero,
-} from '../visual/renderers/ChibiTextureBaker';
+import { TOY_PERSONALITIES } from '../visual/renderers/toyPersonality';
 
-test('Stage 2 Prototype targets Butterfly exclusively and keeps other 18 heroes untouched', () => {
+test('Fantasy Toy: cả 19 nhân vật đều có cá tính và bạn đồng hành riêng', () => {
   const allHeroes = CharacterDatabase.getAllCharacters();
   assert.equal(allHeroes.length, 19);
-
-  const highCraftIds = allHeroes
-    .map((h) => h.id)
-    .filter((id) => isHighCraftPrototypeHero(id));
-  assert.deepEqual(highCraftIds, ['butterfly']);
-
-  const keys = getButterflyTextureKeys();
-  assert.ok(keys.head.includes('butterfly'));
-  assert.ok(keys.weapon.includes('butterfly'));
+  for (const hero of allHeroes) {
+    assert.ok(TOY_PERSONALITIES[hero.id], `Thiếu cá tính cho ${hero.id}`);
+  }
+  const toys = Object.values(TOY_PERSONALITIES);
+  assert.equal(new Set(toys.map((t) => t.companion)).size, 19);
+  assert.equal(new Set(toys.map((t) => t.title)).size, 19);
 });
 
 test('Butterfly Skill VFX descriptors separate Basic Attack, Skill, and Passive phases', () => {
